@@ -31,3 +31,5 @@ No build tools or npm packages are needed.
 Open `cake.html` and press **Light up your birthday**. The three candle flames light in sequence, followed by a confetti reveal.
 
 Tip: test every chapter on both laptop and phone before sharing. Keep the music optional if you later add it, so the surprise never starts loudly without her choosing it.
+
+Website deployment refresh.
